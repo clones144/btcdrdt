@@ -1,0 +1,50 @@
+#!/bin/bash
+
+# Repository name
+REPO="btcdrdt"
+
+# Safety check
+if [ -d "$REPO" ]; then
+  echo "Directory '$REPO' already exists. Aborting."
+  exit 1
+fi
+
+# Create project directory
+mkdir "$REPO"
+cd "$REPO" || exit 1
+
+# Initialize git
+git init
+
+# Create placeholder Python file
+touch btcdrdt.py
+
+# Create README
+cat > README.md <<EOF
+# btcdrdt
+
+Bitcoin data / time-series tooling.
+EOF
+
+# Create .gitignore
+cat > .gitignore <<EOF
+__pycache__/
+*.pyc
+.env
+.DS_Store
+EOF
+
+# Initial commit
+git add btcdrdt.py README.md .gitignore
+git commit -m "Initial commit: btcdrdt.py"
+
+# Set main branch
+git branch -M main
+
+echo
+echo "Local repository '$REPO' initialized."
+echo "Next steps:"
+echo "1. Create an empty GitHub repo named '$REPO'"
+echo "2. Run:"
+echo "   git remote add origin git@github.com/glendon144/$REPO.git"
+echo "   git push -u origin main"

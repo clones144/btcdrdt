@@ -1,0 +1,16 @@
+##
+# Host Database
+#
+# localhost is used to configure the loopback interface
+# when the system is booting.  Do not change this entry.
+##
+127.0.0.1	localhost
+255.255.255.255	broadcasthost
+::1             localhost
+192.168.0.5 m1 M1
+192.168.0.208 m2
+192.168.0.150 optiplex310 optiplex
+192.168.8.248 Inspiron
+192.168.0.1  gateway
+194.113.211.219 jazz.clonesvr.com jazz
+194.113.210.146 blues.clonesvr.com blues
